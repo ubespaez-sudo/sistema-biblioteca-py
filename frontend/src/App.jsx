@@ -57,7 +57,7 @@ export default function App() {
         <div className="wrap top-in">
           <div className="brand">
             <span className="paw" aria-hidden="true">🐾</span>
-            <div><h1>Biblioteca de Haku</h1><p>Sistema de gestión de préstamos</p></div>
+            <div><h1>Biblioteca de Haku</h1><p>Sistema de gestión de préstamos - Biblioteca Comunal Haku</p></div>
           </div>
           <nav className="tabs" role="tablist">
             {TABS.map(([id, texto]) => (
